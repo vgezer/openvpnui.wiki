@@ -38,7 +38,7 @@ Gives a brief info about the application
 
 ## Tabs
 
-### [Basic]
+### [Basic](Basic)
 
 Sets the minimal configuration parameters to make OpenVPN work
 
